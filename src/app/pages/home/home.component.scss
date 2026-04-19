@@ -84,75 +84,194 @@
   background: linear-gradient(135deg, rgba(228, 44, 87, 0.95), rgba(158, 16, 49, 0.9));
 }
 
-.db-stack {
+.backend-system {
   position: absolute;
-  left: 12%;
-  top: 44%;
-  width: min(24vw, 230px);
+  inset: 0;
 }
 
-.db-stack span {
-  display: block;
-  height: 56px;
-  margin-bottom: 10px;
+.k8s-cluster {
+  position: absolute;
+  inset: 0;
+}
+
+.pod {
+  position: absolute;
+  width: min(16vw, 170px);
+  height: min(12vh, 110px);
+  border-radius: 14px;
+  border: 2px solid rgba(178, 215, 255, 0.8);
+  background: linear-gradient(160deg, rgba(36, 84, 143, 0.8), rgba(18, 39, 74, 0.88));
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.38);
+  z-index: 2;
+}
+
+.pod-top {
+  position: absolute;
+  left: 10%;
+  top: 14%;
+  width: 80%;
+  height: 14%;
   border-radius: 999px;
-  border: 2px solid rgba(255, 123, 107, 0.65);
-  background: linear-gradient(90deg, rgba(255, 123, 107, 0.22), rgba(255, 190, 98, 0.2));
-  box-shadow: 0 0 32px rgba(255, 123, 107, 0.22);
+  background: rgba(207, 231, 255, 0.6);
 }
 
-.connector-lines {
+.pod-cell {
   position: absolute;
-  left: 35%;
-  top: 46%;
-  width: 24%;
-  height: 120px;
+  top: 44%;
+  width: 22%;
+  height: 32%;
+  border-radius: 6px;
+  background: rgba(220, 239, 255, 0.85);
+  box-shadow: inset 0 -4px 0 rgba(36, 84, 143, 0.35);
 }
 
-.connector-lines span {
-  position: absolute;
-  width: 100%;
-  height: 2px;
-  background: linear-gradient(90deg, rgba(255, 123, 107, 0.7), rgba(255, 223, 160, 0.7));
+.pod-cell.c1 {
+  left: 12%;
 }
 
-.connector-lines span:first-child {
-  top: 26px;
+.pod-cell.c2 {
+  left: 39%;
 }
 
-.connector-lines span:last-child {
-  top: 84px;
+.pod-cell.c3 {
+  left: 66%;
 }
 
-.app-window {
+.pod-a {
+  left: 16%;
+  top: 34%;
+}
+
+.pod-b {
+  left: 43%;
+  top: 22%;
+}
+
+.pod-c {
+  left: 43%;
+  top: 50%;
+}
+
+.k8s-db {
   position: absolute;
   right: 12%;
-  top: 30%;
-  width: min(40vw, 420px);
-  height: min(36vh, 300px);
-  border-radius: 18px;
-  border: 1px solid rgba(255, 223, 160, 0.45);
-  background: rgba(19, 18, 28, 0.72);
-  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.48);
-  padding: 16px;
+  top: 36%;
+  width: min(12vw, 130px);
+  height: min(14vh, 128px);
+  z-index: 2;
 }
 
-.app-header {
-  height: 20px;
-  border-radius: 10px;
-  margin-bottom: 14px;
-  background: linear-gradient(90deg, rgba(255, 123, 107, 0.5), rgba(255, 223, 160, 0.38));
-}
-
-.app-row {
-  height: 14px;
+.k8s-db-layer {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 32%;
   border-radius: 999px;
-  margin-bottom: 10px;
-  background: rgba(255, 255, 255, 0.22);
+  border: 2px solid rgba(255, 190, 115, 0.82);
+  background: linear-gradient(180deg, rgba(255, 173, 120, 0.72), rgba(175, 72, 35, 0.66));
+  box-shadow: 0 7px 16px rgba(0, 0, 0, 0.35);
 }
 
-.app-row.short {
-  width: 65%;
+.k8s-db-layer:nth-child(1) {
+  top: 0;
+}
+
+.k8s-db-layer:nth-child(2) {
+  top: 34%;
+}
+
+.k8s-db-layer:nth-child(3) {
+  top: 68%;
+}
+
+.k-link {
+  position: absolute;
+  height: 2px;
+  transform-origin: left center;
+  background: linear-gradient(90deg, rgba(145, 212, 255, 0.8), rgba(255, 214, 139, 0.74));
+  box-shadow: 0 0 10px rgba(138, 204, 255, 0.42);
+  z-index: 1;
+}
+
+.link-ab {
+  left: 31%;
+  top: 39%;
+  width: 17%;
+  transform: rotate(-22deg);
+}
+
+.link-ac {
+  left: 31%;
+  top: 45%;
+  width: 17%;
+  transform: rotate(23deg);
+}
+
+.link-bd {
+  left: 56%;
+  top: 31%;
+  width: 20.2%;
+  transform: rotate(16deg);
+}
+
+.link-cd {
+  left: 55%;
+  top: 59%;
+  width: 21%;
+  transform: rotate(-14deg);
+}
+
+.link-bc {
+  left: 51%;
+  top: 40%;
+  width: 12%;
+  transform: rotate(90deg);
+}
+
+.packet {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff4c5;
+  box-shadow: 0 0 10px 2px rgba(255, 244, 197, 0.9);
+  transform: translate(-50%, -50%);
+  animation: flow 1.9s linear infinite;
+}
+
+.packet.p2 {
+  animation-delay: 0.35s;
+}
+
+.packet.p3 {
+  animation-delay: 0.7s;
+}
+
+.packet.p4 {
+  animation-delay: 1.05s;
+}
+
+.packet.p5 {
+  animation-delay: 1.35s;
+}
+
+@keyframes flow {
+  0% {
+    left: 0;
+    opacity: 0.25;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    left: 100%;
+    opacity: 0.1;
+  }
 }
 
 .frontend {
@@ -274,7 +393,7 @@
 }
 
 .click-2 {
-  right: 22%;
+  right: 28%;
   top: 36%;
   animation-delay: 0.5s;
 }
@@ -479,12 +598,6 @@
     height: 64vh;
   }
 
-  .db-stack {
-    left: 4%;
-    width: 30vw;
-    top: 48%;
-  }
-
   .tech-logo {
     min-width: 76px;
     height: 34px;
@@ -517,19 +630,57 @@
     top: 8%;
   }
 
-  .db-stack span {
-    height: 38px;
+  .pod {
+    width: 26vw;
+    height: 74px;
+    border-radius: 14px;
   }
 
-  .connector-lines {
-    left: 28%;
-    width: 20%;
-  }
-
-  .app-window {
-    right: 2%;
-    width: 50vw;
+  .pod-a {
+    left: 5%;
     top: 34%;
+  }
+
+  .pod-b {
+    left: 35%;
+    top: 22%;
+  }
+
+  .pod-c {
+    left: 35%;
+    top: 50%;
+  }
+
+  .k8s-db {
+    right: 3%;
+    top: 36%;
+    width: 20vw;
+    height: 96px;
+  }
+
+  .k-link {
+    height: 1.5px;
+  }
+
+  .link-ab,
+  .link-ac {
+    left: 27%;
+    width: 14%;
+  }
+
+  .link-bd,
+  .link-cd {
+    left: 54%;
+    width: 18%;
+  }
+
+  .link-bd {
+    left: 55%;
+    width: 21.2%;
+  }
+
+  .link-cd {
+    left: 53%;
   }
 
   .ui-window {
