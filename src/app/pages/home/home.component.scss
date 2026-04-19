@@ -1,0 +1,82 @@
+.scene {
+  height: 400vh;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #111 0%, #000 70%);
+}
+
+.MainItem {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  text-decoration: none;
+  color: white;
+
+  font-weight: 700;
+
+  /* 👇 IMPORTANT */
+  font-size: clamp(14px, 2.2vw, 22px);
+  white-space: nowrap;       /* interdit retour ligne */
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  padding: 10px;
+
+  opacity: 0;
+  box-shadow: 0 0 50px rgba(255,255,255,0.18);
+}
+
+.MainItem span {
+  display: block;
+  max-width: 100%;
+  word-break: break-word;
+  pointer-events: none;
+}
+
+.p1 {
+  background: radial-gradient(circle at 30% 30%, #ff7b6b, #c93020);
+}
+
+.p2 {
+  background: radial-gradient(circle at 30% 30%, #5aa8ff, #1f67b8);
+}
+
+.p3 {
+  background: radial-gradient(circle at 30% 30%, #46d46c, #137b32);
+}
+
+.p4 {
+  background: radial-gradient(circle at 30% 30%, #ffb14a, #d97a09);
+}
+
+.MainItem:hover {
+  box-shadow: 0 0 70px rgba(255,255,255,0.28);
+}
+
+@media (max-width: 768px) {
+  .MainItem {
+    width: 130px;
+    height: 130px;
+    font-size: 20px;
+    padding: 14px;
+  }
+
+  .scene {
+    height: 390vh;
+  }
+}
